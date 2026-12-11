@@ -1,0 +1,1 @@
+GitHub Pages: Dateien aus diesem ZIP in ein Repository hochladen. Settings > Pages > Deploy from a branch > main / root. HTTPS-Adresse in Chrome öffnen und zum Startbildschirm hinzufügen. Fotos bleiben lokal.
