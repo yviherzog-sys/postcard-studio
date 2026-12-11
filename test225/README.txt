@@ -1,0 +1,1 @@
+Alle vier App-Dateien in einen separaten GitHub-Ordner test225 hochladen. Kein Service Worker in dieser Beta. Produktion unverändert lassen.
